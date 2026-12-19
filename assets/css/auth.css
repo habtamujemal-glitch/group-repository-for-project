@@ -1,0 +1,132 @@
+.auth-section {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 42px 18px;
+    background: #f5f7fa;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 34px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(20, 35, 30, 0.09);
+}
+
+.auth-card h1 {
+    margin: 0 0 8px;
+    color: #183b31;
+    text-align: center;
+    font-size: 28px;
+}
+
+.auth-intro {
+    margin: 0 0 24px;
+    color: #68736e;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.auth-card label {
+    margin-top: 5px;
+    color: #263b33;
+    font-weight: 600;
+}
+
+.auth-card input,
+.auth-card select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 12px;
+    border: 1px solid #d5ddd8;
+    border-radius: 7px;
+    background: #fff;
+    color: #24332c;
+    font: inherit;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+    outline: 2px solid #9ac8b5;
+    border-color: #176b52;
+}
+
+.auth-button {
+    min-height: 46px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 7px;
+    background: #176b52;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-button:hover {
+    background: #10533f;
+}
+
+.auth-message {
+    margin: 0 0 16px;
+    padding: 12px 14px;
+    border-radius: 7px;
+    line-height: 1.5;
+}
+
+.auth-error {
+    background: #fff0f0;
+    color: #9b2020;
+}
+
+.auth-success {
+    background: #eaf7ee;
+    color: #176236;
+}
+
+.auth-message a {
+    display: inline-block;
+    margin-left: 5px;
+    color: inherit;
+    font-weight: 700;
+}
+
+.auth-switch {
+    margin: 20px 0 0;
+    color: #68736e;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #176b52;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+    .auth-section {
+        padding: 24px 12px;
+    }
+
+    .auth-card {
+        padding: 24px 19px;
+    }
+
+    .auth-card h1 {
+        font-size: 24px;
+    }
+}
